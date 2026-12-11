@@ -1,0 +1,2209 @@
+{
+ "work": "津守国基集（続国歌大観 底本）",
+ "work_id": "zkt-kunimoto",
+ "repo": "kumoi-no-fumigura/kunimoto-shu",
+ "yomi": "つもりのくにもとしゅう",
+ "category": "私家集",
+ "kind": "kashu",
+ "era": "平安後期",
+ "author": "津守国基",
+ "description": {
+  "kind": "私家集（続国歌大観 第二冊）",
+  "era": "平安後期",
+  "author": "津守国基",
+  "desc": "住吉社の神主、津守国基の家集。この本文は『続国歌大観』を底本とする。底本の違う本文を「津守国基集（群書類従 底本）」として別に収める。"
+ },
+ "editions": [
+  {
+   "pid": "873676",
+   "title": "続国歌大観 歌集部 第二冊",
+   "editor": "松下大三郎 編",
+   "series": "続国歌大観",
+   "publisher": "",
+   "year": 1911,
+   "pages": "",
+   "url": "https://dl.ndl.go.jp/pid/873676"
+  }
+ ],
+ "status": "下校正済み",
+ "license": {
+  "text": "CC0 1.0"
+ },
+ "translation": {
+  "count": 143
+ },
+ "blocks": [
+  {
+   "id": "zkt-kunimoto-0001",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "霞籠佐保山といふ事をよめる",
+   "author": "",
+   "text": "春くれば麓もみえずさほ山に霞の衣立ちぞかけつる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0002",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "忍岡雉",
+   "author": "",
+   "text": "霞こそ忍ぶの岡に立ぬれど雉子の聲は包まざりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0003",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "宿船聞鶯",
+   "author": "",
+   "text": "聞すてゝ過し行かねば鶯の聲は船路のとまり也けり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0004",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "梅花盛薫",
+   "author": "",
+   "text": "さよ更て遠の里なる梅の香の吹くる風に類ふなる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0005",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "雪中梅花",
+   "author": "",
+   "text": "風吹て雪降かゝる梅の花散かちらぬかえ社みわかね",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0006",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "山家皆梅花",
+   "author": "",
+   "text": "懷しきかのみ社すれ山里は梅の匂はぬ宿しなければ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0007",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "春色浮水",
+   "author": "",
+   "text": "緑なる河べの柳かげさせば水にも春の色ぞみえける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0008",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "岸柳臨水",
+   "author": "",
+   "text": "水の面に柳の影の靡くをばそこにも風の吹かとぞみる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0009",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "山花未落",
+   "author": "",
+   "text": "櫻花まださかりなり高圓の春の山風のどけかるらし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0010",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "見花述懷",
+   "author": "",
+   "text": "年每に花みぬ春はなけれどもあくことのなき山櫻かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0011",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "花時無外人",
+   "author": "",
+   "text": "春くれば疎き人こそなかりけれ同じ心に花を惜めば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0012",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "閑庭落花",
+   "author": "",
+   "text": "見人もなき庭の面に散花をふまでみるこそ心安けれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0013",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "追歲尋花",
+   "author": "",
+   "text": "年每に山べ殘さず尋ぬれどまだこそあかね散ぬ櫻に",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0014",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "花殘待人",
+   "author": "",
+   "text": "尋ねくる人もやあると足引の山下影に花ぞのこれる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0015",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "苗代",
+   "author": "",
+   "text": "眞菅生る野澤のをだを打返し種蒔て見しめはへてみゆ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0016",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "如月や彌生になれば山賤の門田のそひに種まきてけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0017",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "歸雁",
+   "author": "",
+   "text": "薄ずみにかく玉章とみゆる哉霞める空に歸る雁がね",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0018",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "行歸る旅の空にや日數へむはりき長閑くみゆる雁音",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0019",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "遠山霞薄",
+   "author": "",
+   "text": "春深くまだ霞ける故鄕の遠路の山をほのもみましや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0020",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "三月盡",
+   "author": "",
+   "text": "吹風の誘ふに花は散とみきたが語ふに春はいぬるぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0021",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "三月つごもりの日ある人のもとより",
+   "author": "",
+   "text": "心あらば散殘らなむ櫻花暮行く春のかたみばかりに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0022",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "櫻花梢ばかりをかたみにて春と共にぞ散ていにける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0023",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "夏夜待郭公",
+   "author": "",
+   "text": "夏のよの長からませば郭公心やすくも待たまし物を",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0024",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "ほのかにぞこの夕暮に郭公をちの岡べの森になく也",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0025",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "尋處聞郭公",
+   "author": "",
+   "text": "待かねてこぞのならひに山里を尋くればぞ鳴く郭公",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0026",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "納涼",
+   "author": "",
+   "text": "流出る水に暑さの忘られて涼む氣色ぞ打とけにける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0027",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "樹陰似秋",
+   "author": "",
+   "text": "夏のひの木の下影の凉しきは忍びに秋や兼てきつ覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0028",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "七夕",
+   "author": "",
+   "text": "織女にほか心をし貸たらば唯一夜には歸らざらまし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0029",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "萩花をよめる",
+   "author": "",
+   "text": "朝未明萩原みれば露を重み撓なる枝の最どたわなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0030",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "紅葉",
+   "author": "",
+   "text": "紅葉ばのちれるが上に散積めば錦重ぬる庭と社みれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0031",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "水邊紅葉",
+   "author": "",
+   "text": "時雨つゝ雨とふればか紅葉ばの淺き汀に色の深きは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0032",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "草花廻水",
+   "author": "",
+   "text": "秋の野を移せる宿の池なれば岸の儘にぞ花は匂へる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0033",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "無山里月",
+   "author": "",
+   "text": "ほかよりも光久しく爽けさは月の隱るゝ山なしの里",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0034",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "月浮山水",
+   "author": "",
+   "text": "汲人のなき山の井の濁り沼さやかに澄る秋の夜の月",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0035",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "綏木森月",
+   "author": "",
+   "text": "いつとなく綏木の森の木間より長閑に月はみえずや有覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0036",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "初冬",
+   "author": "",
+   "text": "いつのまに空の氣色の變る覽烈しきけさの山颪の風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0037",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "旅中時雨",
+   "author": "",
+   "text": "定なく時雨て過る山路には菅の小笠を脫み脫がずみ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0038",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "すがたの池水鳥",
+   "author": "",
+   "text": "水鳥の己がすがたの池水に映る折こそ我をみるらめ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0039",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "旅宿雪",
+   "author": "",
+   "text": "獨ぬる草の枕はさゆれども降つむ雪を拂はでぞみる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0040",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "行路雪",
+   "author": "",
+   "text": "雪降て路たづ〳〵し逢坂の關の岩角見えみ見えずみ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0041",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "雪埋山路",
+   "author": "",
+   "text": "雪深みこまのつまおと音もせず山下水にわたす板橋",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0042",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "歲暮",
+   "author": "",
+   "text": "來春にあはまくことは思へ共暮ぬる年の惜くやは非ぬ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0043",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "戀侘びて獨ぬるよを眞袖もて床うち拂ひ哀とぞ思ふ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0044",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "手枕を交さむ事は難く共跡にはふせよ裳裾ひききむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0045",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "狹筵に妹をふせばや狹く共衣しきつき片はしにねむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0046",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "我妹子が額の髪の亂よりたわき眉根をみしが戀しき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0047",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "我妹子が肌に着馴のきぬもがな戀慰めに身にもまつはむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0048",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "逢難き戀に心や惑ふらむつらき人をも思ひしらぬは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0049",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "逢ひがたかりし女に",
+   "author": "",
+   "text": "苧生の浦の恨てのみぞよをばふる逢事なくになれる身なれば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0050",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "逢はむと契りたる人をよそに見て",
+   "author": "",
+   "text": "よそにみて過ける物を箒木の伏屋てふなぞ人頼めなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0051",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "女の許にまかりて返されて",
+   "author": "",
+   "text": "うしと思ふ人の心は草ばかは歸る袂の露けかるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0052",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "ひるなりと物語せむといふに見苦しなほよるといひ侍りし女に",
+   "author": "",
+   "text": "あふ事を晝は渚にあさりせね海士の釣舟夜をこそまて",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0053",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "語らひて侍りし女のまた更に心强かりしかば",
+   "author": "",
+   "text": "難面きにこりぬ心を思知れこれの昔の名殘なるべし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0054",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "つれなくは偖もやみなで何にかは折々人の思出らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0055",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "つれなき女の夢に見えしかば",
+   "author": "",
+   "text": "明ぬ共君とてけさはねたらまし今宵の夢の現也せば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0056",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "いかでと思ふ女のかひこひたりしに",
+   "author": "",
+   "text": "戀しとて君恨みせば人知ず思かひある心ちせましや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0057",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "思ふらむ心も知で恨みたるかひ有見と今こそはみれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0058",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "いひいでむ事のはゞかりしかりし人におづ〳〵さる心なむあると知らせむと",
+   "author": "",
+   "text": "賤の身に頓て心の類へかしさもあるまじき事も思はじ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0059",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "波立むことを包まぬ身也せば思ふと云は嬉しからまし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0060",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "又やりはべりし",
+   "author": "",
+   "text": "逢迄の事は難くと人しれぬ心のゆくを遣るといはなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0061",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "人しれぬ心のきつゝ積りなば無き名の高く成も社すれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0062",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "物越にていらへばかりする女に",
+   "author": "",
+   "text": "聞ゆる聲を心に取かへて隔てなき人思ひてしがな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0063",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "四月ばかりにかへり事をせぬ女のもとにくちをしきよしを云ひ遣して侍りしかば",
+   "author": "",
+   "text": "郭公里をも分ず語らへば答へをなどか爰にしもせむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0064",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "郭公よ深き聲をあはれとも思ひしらずば何か答ふる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0065",
+   "pid": "873676",
+   "pages": [
+    89
+   ],
+   "no": null,
+   "kotobagaki": "秋の夜の長きひとりねを思ひやれと云ひ遣したりしが女",
+   "author": "",
+   "text": "秋夜は人からならず昔より明し兼ねぬる物と知ずや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0066",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "長しとも歎かざらまし君と我枕並ぶる秋の夜ならば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0067",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "語らひて侍りし女のもとに久しう音せざりしかば云ひおこせて侍りし",
+   "author": "",
+   "text": "兼てより人の心を知らませば契しことを賴まゝしやは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0068",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "賴めしを心みむとて音せねば忘れたり共思ひける哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0069",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "まだ睦じくもあらぬ女どもの仁和寺に遊びにまかりて日の暮れにしかば留まりて明くるあした歸るとて",
+   "author": "",
+   "text": "よそ人は睦まじと社思ふらめならびの岡にねてし歸れば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0070",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "宮仕へする女を迎へておくりてあしたに",
+   "author": "",
+   "text": "朝ね髪たが手枕にたわつけてけさは降こし形見とかみる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0071",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "能登守正月つごもり頃にこし地はまだ雪埋もれてなむあると云ひおこせて侍りしかば",
+   "author": "",
+   "text": "思遣るまだ雪深き越路には霞む空をや春と見るらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0072",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "すりの大夫の播磨くだりにいちのすまで送りきこえ侍りしに舟こぎ離るゝ程に霞の隔てしかば",
+   "author": "",
+   "text": "島隱れ漕行く迄も見るべきにまだ消立つる春の霞か",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0073",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "花山にまかりたりしに僧正のむろのまへと覺しき所に櫻の朽ち残りたるがたゞ一枝咲きたりしかば",
+   "author": "",
+   "text": "あるじなきすみかに殘る櫻花あはれ昔の春や戀しき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0074",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "花見に人々のまかるが音もせぬに遺し侍りし",
+   "author": "",
+   "text": "櫻みにいざと人こそ云ねども花に心は誘はれぞする",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0075",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "花ちりて後うちのけしきのかすめるを見て　左兵衛佐",
+   "author": "",
+   "text": "山櫻いまは殘らず散りぬらむ何たちかくす春の霞ぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0076",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "花ちれる跡のつれ〴〵みせじとて山立隱す朝霞なり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0077",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "女の逢ひがたかりしに二月の晦日頃に遣し侍りし",
+   "author": "",
+   "text": "春風は隔つる霞吹き亂れ亂れのまにも花やみゆると",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0078",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "花散らす風は吹とも春霞立ち隔てゝはいかゞ見ゆべき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0079",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "雨のふりし日女のもとに遣し侍りし",
+   "author": "",
+   "text": "春風や人を忘れぬ妻ならむしめ〳〵物を思ひ出つる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0080",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "春風を忘れぬ妻になすめれば降たる中の心ち社すれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0081",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "春の夜女とゐて物語して",
+   "author": "",
+   "text": "手束弓春のよ君と圓居してみけしの下にいる身ともがな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0082",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "四月一日ある女の家を過ぐとて何事かと云ひいれさせて侍りしに返りごとをばいはで山吹の花をおこせたりしかば",
+   "author": "",
+   "text": "梔の色に咲けばか山吹の過行く春を止れともいはぬ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0083",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "ある人の塔とりしてのちはじめて人々よびて歌よみ侍りしに藤花久盛といふことをよみ侍りしついでに",
+   "author": "",
+   "text": "宿からか夏になれ共藤の花移ろふ色のみえずも有哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0084",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "布引の瀧にて人々歌よみ侍りしついでに",
+   "author": "",
+   "text": "高ねより落ぐる程をしらぬ哉幾ひろならむ布引の瀧",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0085",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "筑前の司賴家五月ばかりにいさゝかに營むことなむあるかざめやうの物とこひみ侍りしに送るとて",
+   "author": "",
+   "text": "五月雨に田蓑の島の蜑人の被くかざめは君が爲なり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0086",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　賴家",
+   "author": "",
+   "text": "天くだる神の驗とみる物は田蓑の島のかざめ也けり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0087",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "賀茂の禰宜成助に始めてあひて",
+   "author": "",
+   "text": "聞渡る御手洗河の水淸みそこの心は今日ぞしるべき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0088",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "住吉の待かひ有て今日よりは難波のこともしらす計ぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0089",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "その日まうできあひて　祇園別當良暹",
+   "author": "",
+   "text": "住吉の御手洗河も流合ひて此渡り社すまゝほしけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0090",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "賀茂の御手洗河のほとりに涼み侍りしに",
+   "author": "",
+   "text": "神山のしたもさゝに流れ出る御手洗河の水の凉しさ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0091",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　成助",
+   "author": "",
+   "text": "我里にかたりも渡れけふ結ぶ御手洗河の水の涼しき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0092",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "七月七日住吉よりまかり登りしに天の河といふ所にて日の暮れにしかばとゞまりて舟をあらひきよめて織女にかすとて",
+   "author": "",
+   "text": "七夕は思ひしらなむ天の河急ぐ渡りに舟をかしつる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0093",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "八月ばかりに月のあかく侍りし夜三條大納言の御もとに月をみて詠み侍りし",
+   "author": "",
+   "text": "さやかなる月みる毎に雪積る心は空にみちやしぬ覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0094",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "み空ゆく月は哀れと思ふらむゆたにも君が詠めける哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0095",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "同じ頃うまごのわらはの袴に萩の花を書きたるを大納言見給ひて誰ともなくていみじうさうぞきたるざふし女に持たせてなげいれさせ給ひたりし",
+   "author": "",
+   "text": "主しらで萩のするなる高圓ののも心みに衣まかせむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0096",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "袖垂て高間の野路を君ゆかば萩の花摺すりや亂らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0097",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "八月ばかりに成助が嵯峨にまかりてそれよりよびにおこせて侍りしかば",
+   "author": "",
+   "text": "心とは招かじ物を花薄さがのゝ風のたよりなるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0098",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "草靡く風は吹とも花薄我ほにいでゝ招かざらまし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0099",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "八月ばかりに豐前守保定くだるとてみてくらじまにて馬の草刈らせけるをせいしければ刈らすべき山の下し文こひたりしに遣すとて",
+   "author": "",
+   "text": "秋風に草葉まかする豐國の民のなびかむ例と思へば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0100",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "和泉の國吹飯の浦といふ所にまかりとゞまりたりしに夜ふけて山のかたにはしかの聲聞え渚には千鳥なきしかば",
+   "author": "",
+   "text": "鹿の音を哀と聞に秋の夜の吹飯の浦に千鳥さへ鳴く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0101",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "すりの大夫ふしみの森の下にて紅葉の散るに年の老いぬることをたとへて人々歌よみ侍りし",
+   "author": "",
+   "text": "紅葉する森には春も又きなむ我身の秋を頓て枯行く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0102",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "物へまかる道にて雨の降りしかば",
+   "author": "",
+   "text": "雨降ぬいざ宿からむ此里の遠の野路には人も住なく",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0103",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "ある人の紀の國へくだるとて住吉を過ぎて堺といふ所にてとゞまり侍りしかば",
+   "author": "",
+   "text": "住吉の渡りにだにも音せねば堺の里を思ひこそやれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0104",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "或る人の住吉に參りてよみ侍りし",
+   "author": "",
+   "text": "徒に老にけりとや住吉の松も我身を今日はみるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0105",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "君が代や千年迄へむ住吉の松に久しき友と見えつゝ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0106",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "津のかみ範永住吉に神拜すとて",
+   "author": "",
+   "text": "我身こそ神さび增れ住吉の小高き松の蔭にゐぬれば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0107",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "住吉の松の齡に肖えぬれば君をも千世の友とこそみれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0108",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "住吉に人々多くまゐりて雨の降りしにぬるゝ事をいひしかば",
+   "author": "",
+   "text": "濡るゝにて思ひしらなむ諸人は天降りたる神の驗を",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0109",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "美濃の國へまかりてくだるにある女の許にまかりて暇こひて立つにいふことの侍らざりしかば",
+   "author": "",
+   "text": "暫ともなどか留めぬ不破の關稻葉の山のいなばいれとや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0110",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "旅の空行べき君と知りぬれば何か留めむ關の名立に",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0111",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "津の國に侍りし頃京にあひしりたる人のもとに遣す文のうは書きに",
+   "author": "",
+   "text": "津國の難波よりぞと云ず共其手をみては其と知らなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0112",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "故讃岐守に始めて逢ひ聞えさせたりしに詠みかけられたりし",
+   "author": "",
+   "text": "住吉の松をぞ賴む今日よりは千年はふとも思變らじ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0113",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "住吉の松の千年もあかなくに萬代迄を今日は契らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0114",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "賀茂の禰宜なりすけがもとへ貝つ物やるとて",
+   "author": "",
+   "text": "したゞみも飽さだえも蛤も搔集めたり皆ながら見よ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0115",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　成助",
+   "author": "",
+   "text": "難波潟なにはの物も貝有て朝滿潮のみつとしらなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0116",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "歎く事の侍りし頃とふべき人のとはざりしかば",
+   "author": "",
+   "text": "知る知ず訪ぬ人なく訪つるに終に音せで君ぞ巳ぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0117",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　良暹",
+   "author": "",
+   "text": "死ぬ許歎いりてぞ音はせぬ知も知ぬしとふはとふかは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0118",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "賀茂の行幸に宮づかさどもかうぶり賜はりてまかり歸りてやすむ所に六位にて侍りし時",
+   "author": "",
+   "text": "紅葉するかつらの中に住吉の松のみひとり綠なる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0119",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "對馬にまかりたりしに我が國のかたは遙になりて新羅の山の見えしかば",
+   "author": "",
+   "text": "舟出せし博多や孰ら對馬には知ぬ新羅の山はみえつる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0120",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "但馬の國に朝倉といふ所に歌よむ尼なむあると聞きてまかりて物語し侍りしついでに",
+   "author": "",
+   "text": "朝倉やまだみぬ里に尋ねくる心の程を思ひ知らなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0121",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　あま",
+   "author": "",
+   "text": "尋來てみるにかひなき宿也と朝倉山を忘れざらなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0122",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "石山に參りて歸り侍りしに瀨田の橋のほとり馬に乘りたる女のきつれたるが夕立のせしかば關寺の大門に同じく立ちいりたるに云ひかけ侍りし",
+   "author": "",
+   "text": "東路をくる妹ならば言問はむ伏屋と云て誰か留めし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0123",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　女",
+   "author": "",
+   "text": "東路の伏屋になにか尋ぬらむけふ逢坂のことや契らぬ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0124",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "住吉に賀茂の神主なりすけくだりたりと聞きて　加賀左衛門命婦",
+   "author": "",
+   "text": "葵草おふとし聞けば住吉の岸にぞ今は摘べかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0125",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "住吉は忘れ草ぞといはるれど人に葵を植ゑてまつ也",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0126",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "あはの國よりかみのゝ道からまかり上りしに陵河に入江の浦といふ所にて風ふきて八日まで舟を出さすあやしみ歎くほどに人の夢に住吉のひとのする事もなくておりのぼりするがやすからねばおきながふかする風なりとなむみえると語れば驚きて尋ぬればなぎさに神の社ありみをの明神と申す假にみてぐら挾みてしでに書きつけ侍りし",
+   "author": "",
+   "text": "みをの神住と聞てぞ入江なるなぞ舟据て日數へぬ覽",
+   "sachu": "かくてぞ程なく風やはらぎ波靜かにて舟出だし侍りし",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0127",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "おほやけに申す事侍りしに申し文にそへて奏者の御もとに",
+   "author": "",
+   "text": "住吉のあまつ社のうれへには心よせなれ雲のうへ人",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0128",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "同じく申す事の程すぎ久しかりしかば",
+   "author": "",
+   "text": "雲の上は月ぞさやかにさえ渡るまだ滯ることや何なり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0129",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　兵衛佐",
+   "author": "",
+   "text": "滯ることはなけれど住吉のまつ心にや久しかるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0130",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "公に申す事のともかくも仰せ下され侍らざりしかば住吉へまかりくだるとて奏者の御もとに",
+   "author": "",
+   "text": "早晩と御言きかまく住吉の松なる神にいかゞ云べき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0131",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "藏人少將うちにのみさぶらひ給ひて久しうあひ聞えさせねば月夜なりし頃",
+   "author": "",
+   "text": "雲の上に隔てゝ月のもりこねば賤の宿りは朧なる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0132",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし　少將",
+   "author": "",
+   "text": "雲の上にみるだに飽かぬ月影を理なりし賤の宿りは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0133",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "成助がきやう中けがらはしきことあれば京へもえ出でず御社にこもりゐてなむあるといひおこせて侍りしかば",
+   "author": "",
+   "text": "神垣に穢らはしけきみ知いまは己が心を孰ちやるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0134",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "住吉より京へのぼり侍りしにみつてらの程にて雨のふりしかば人の家に立ちいりたりしにいみじうもりしかば",
+   "author": "",
+   "text": "煤たるゝみつの萱屋の板庇久しくなりて雨も溜らず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0135",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "江中納言大宰帥になりて下られしにかはじりにまかりむかひて物語のついでに",
+   "author": "",
+   "text": "六年にぞ君はきまさむ住吉のまつべきみ社痛く老ぬれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0136",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "すむ人の過行く我も住吉の松の千年と祈らざらめや",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0137",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "三條大納言すゞしのむしろ奉るとて",
+   "author": "",
+   "text": "羨まし我が獨寢のさむしろに誰とか君が手枕をせむ",
+   "sachu": "正二位大納言をばいかで羨むぞやすからぬことなりとていみじうこそ笑ひ給ひしか",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "六條すりの大夫の上に石だゝみせむとて石とりてとありしかば聞えさすとて",
+   "author": "",
+   "text": "難きと勵みけりとも思知れ石をわりつゝ君に仕ふる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138a",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "同じ人におほえびを聞えさすとて",
+   "author": "",
+   "text": "住の江の翁姿ぞ哀なる海に老いつゝこしのかゞまる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138b",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "わたつみの老な歎きそ住吉の松にかゝれる沖つ白波",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138c",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "同じ人の播磨くだりにかちしなりしかば",
+   "author": "",
+   "text": "諸共に鞭はあげねど慕はるゝ心は君に後れやはする",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138d",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "心をば同じ道には類ふとも猶住吉のきしもせじかし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138e",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "老の後に月をみてよみ侍りし",
+   "author": "",
+   "text": "飽ずして老はてにける我身哉こむよの闇も照せ月影",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138f",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "伯の母のたうのつまどの板を乞はれたりしかば遣して後に",
+   "author": "",
+   "text": "槇のとを西に明てや月をみるさき立行に言傳をして",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138g",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "西へ行月みる度に槇のとを君思ひつるつまにする哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138h",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "前左衛門佐のもとより久しく音せずとていひ遣したりし",
+   "author": "",
+   "text": "水籠りに一日もおちず思へども人忘れけり住吉の松",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138i",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "かへし",
+   "author": "",
+   "text": "住江の松に絶せず吹風ぞきつせそへつゝ忘やはする",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138j",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "同じ佐のもとに貝つものをませくだ物にして聞えさすとて",
+   "author": "",
+   "text": "渡つみの浪の花さく浮木にはかき蛤のなるにや有覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0138k",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "備中守仲實くだられしに難波江のほとりにまかりむかひたるに小舟のはたつひたるがありしを見て詠み侍りし",
+   "author": "",
+   "text": "難波江に年經にたる舟なれば蘆の葉摺にはた馴にけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0139",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "備中守",
+   "author": "",
+   "text": "難波江の蘆の葉わきにはた馴て今日を待ける舟の景色か",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0140",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "若狹阿闍梨隆源",
+   "author": "",
+   "text": "蘆の葉の茂みを分る舟なれば年は積れどなるゝなる覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0141",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "尾張守に聞えさする事ありて",
+   "author": "",
+   "text": "尾張なるはゝりの絲を手玉ゆら機めのおれる衣のき欲き",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0142",
+   "pid": "873676",
+   "pages": [
+    90
+   ],
+   "no": null,
+   "kotobagaki": "住吉の堂の砌のいしとりに紀の國にまかりたりしに和歌の浦の玉つ島に神の社おはす尋ね聞けば衣通姫のこの所を面白がりてかみになりておはすなりとかのわたりの人云ひ侍りしかば詠みて奉りし",
+   "author": "",
+   "text": "年ふれど老もせずして和歌浦に幾代に成ぬ玉つ島姫",
+   "sachu": "かくよみて奉りたりし夜の夢にからかみあけてもから衣きたる女房十人ばかり出で來りて嬉しき喜びにいふなりとてとるべき石どもを敎へのまゝに求むれば夢の告げのまゝに石ありいしづくりしてわらすれば一度に十二にこそわれて侍りしか拍のかつらばしにかなひ侍りにき",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-kunimoto-0143",
+   "pid": "873676",
+   "pages": [
+    91
+   ],
+   "no": null,
+   "kotobagaki": "賀茂神主なりつぎに葵こふとて",
+   "author": "",
+   "text": "睦じく賀茂の葵を住吉の松のゆふにもしてま欲きを",
+   "sachu": "なりつぎ葵をばめでたくしたてゝ遣して返り言は力及ばずと云ひて侍りしこそなか〳〵ありつきたりしか",
+   "poems": [],
+   "jo": ""
+  }
+ ],
+ "poems": [],
+ "catalog": {
+  "work_id": "zkt-kunimoto",
+  "work": "津守国基集（続国歌大観 底本）",
+  "yomi": "つもりのくにもとしゅう",
+  "category": "私家集",
+  "era": "平安後期",
+  "author": "津守国基",
+  "blocks": 154,
+  "chars": 3585,
+  "poems": 154,
+  "yaku": 154,
+  "editions": 1,
+  "updated": "2026-12-11",
+  "updated_at": "2026-12-11T17:37:54+09:00"
+ }
+}
